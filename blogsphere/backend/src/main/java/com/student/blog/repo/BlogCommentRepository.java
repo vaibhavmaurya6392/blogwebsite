@@ -1,0 +1,1 @@
+package com.student.blog.repo; import com.student.blog.model.BlogComment; import java.util.List; import org.springframework.data.jpa.repository.JpaRepository; public interface BlogCommentRepository extends JpaRepository<BlogComment,Long> { List<BlogComment> findByPostIdOrderByCreatedAtAsc(Long postId); }
